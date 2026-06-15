@@ -1,0 +1,30 @@
+name: mushroom_ai
+description: A Mushroom AI classification mock mobile application with local history tracking.
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # For camera capture and picking picture files from device gallery
+  image_picker: ^1.0.7
+
+  # For standard local key-value and JSON history persistence
+  shared_preferences: ^2.2.2
+
+  # For rich material design system icons
+  font_awesome_flutter: ^10.7.0
+
+  # For backend API communication
+  http: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true

@@ -1,0 +1,6 @@
+{
+  "name": "Mushroom AI",
+  "description": "โมบายล์แอปตรวจชนิดเห็ดจากรูปภาพด้วย AI จำลอง ดีไซน์ Material 3 Dark Mode พร้อมระบบบันทึกประวัติ",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
